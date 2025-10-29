@@ -1,0 +1,8 @@
+### Increase Counter
+GET http://localhost:3000/counter-increase
+
+### Read Counter
+GET http://localhost:3000/counter-read
+
+### Reset Counter
+GET http://localhost:3000/counter-reset

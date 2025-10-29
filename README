@@ -1,0 +1,72 @@
+Project Overview
+
+This is my Task 1 submission for the Node.js logging implementation.
+The project is located in the folder TaskSix and demonstrates how to use the Winston (v3.11.0) library to log events in a Node.js application.
+The goal was to record messages of different levels (info, warn, error) to both the console and log files.
+
+Project Structure
+TaskSix/
+├── .gitignore
+├── package.json
+├── package-lock.json
+└── src/
+├── logger.js
+└── main.js
+
+Setup Instructions
+
+Open the TaskSix folder in your terminal or editor.
+
+Install the required dependencies:
+
+npm install
+
+Run the program:
+
+node src/main.js
+
+How It Works
+
+    The logger.js file defines and configures Winston with:
+
+      Console output for all messages
+      logs/error.log for error messages
+      logs/combined.log for all log messages
+
+    The main.js file sends sample logs to demonstrate different log levels.
+
+Example Output
+
+Console Output:
+
+{"level":"info","message":"This is an informational message","timestamp":"2025-10-29T18:20:00.100Z"}
+{"level":"warn","message":"This is a warning message","timestamp":"2025-10-29T18:20:00.101Z"}
+{"level":"error","message":"This is an error
+message","timestamp":"2025-10-29T18:20:00.102Z"}
+
+Technologies & Versions
+
+Node.js: v18
+
+Winston: v3.11.0
+
+.gitignore
+
+To ensure a clean repository, I excluded generated and environment files:
+
+node_modules/
+logs/
+.env
+.DS_Store
+
+Testing
+
+I tested the program by running it with:
+
+node src/main.js
+
+and confirmed that:
+
+All logs appeared correctly in the console.
+
+Both error.log and combined.log files were created in the logs/ directory.

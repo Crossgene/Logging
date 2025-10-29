@@ -1,0 +1,9 @@
+# Node modules (both tasks)
+node_modules/
+
+# Log files (both tasks)
+logs/
+
+# Environment and system files
+.env
+.DS_Store

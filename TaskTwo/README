@@ -1,0 +1,84 @@
+Project Overview
+
+This is my Task 2 submission for the Tally Counter REST API.
+It is located inside the folder TaskSix/TaskTwo.
+In this project, I built a simple REST API using Express (v4.18.2) and Winston (v3.11.0) that works as a tally counter.
+The counter can be increased, read, or reset, and all activities are logged using the same Winston logger configuration as in Task 1.
+
+Project Structure
+TaskSix/
+└── TaskTwo/
+├── package.json
+├── rest.http
+└── src/
+├── counter.js
+├── logger.js
+├── main.js
+└── routes.js
+
+Setup Instructions
+
+Open the TaskSix/TaskTwo folder in your terminal or editor.
+
+Install all required dependencies:
+
+npm install
+
+Start the server:
+
+node src/main.js
+
+The application will start on http://localhost:3000
+
+Available Endpoints
+Method Endpoint Description Example Response
+GET /counter-increase Increases counter by 1 { "count": 1 }
+GET /counter-read Reads current counter value { "count": 1 }
+GET /counter-reset Resets counter to zero { "count": 0 }
+
+Logging Details
+
+Every main event, endpoint call, and counter action is logged with Winston.
+Log format examples:
+
+[MAIN] Starting
+[ENDPOINT] GET '/counter-increase'
+[COUNTER] increase 1
+[ENDPOINT] GET '/counter-read'
+[COUNTER] read 1
+[ENDPOINT] GET '/counter-reset'
+[COUNTER] zeroed 0
+[MAIN] Stopping
+
+Log files are the same as in Task 1 and stored under:
+
+TaskSix/TaskTwo/logs/
+├── combined.log
+└── error.log
+
+Testing
+
+I tested all endpoints using:
+
+Postman, and
+
+VS Code REST Client with the rest.http file provided in the project.
+
+All routes returned correct responses and generated accurate log entries.
+
+Technologies & Versions
+
+Node.js: v18
+
+Express: v4.18.2
+
+Winston: v3.11.0
+
+.gitignore
+
+To keep the repository clean, I used:
+
+node_modules/
+logs/
+.env
+.DS_Store
